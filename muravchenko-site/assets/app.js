@@ -385,7 +385,7 @@ document.getElementById("yr").textContent=new Date().getFullYear();
   document.body.appendChild(el);
   let done=false;
   function finish(){ if(done) return; done=true;
-    try{localStorage.setItem("mf_intro","1")}catch(e){ try{sessionStorage.setItem("mf_intro","1")}catch(e2){} }
+    const now=String(Date.now()); try{localStorage.setItem("mf_intro",now)}catch(e){ try{sessionStorage.setItem("mf_intro",now)}catch(e2){} }
     document.documentElement.classList.remove("intro-on"); el.classList.add("out"); setTimeout(()=>el.remove(),900); }
   el.addEventListener("click",finish);
   addEventListener("keydown",e=>{ if(e.key==="Escape"||e.key==="Enter"||e.key===" ") finish(); },{once:true});
