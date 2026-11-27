@@ -1,0 +1,1 @@
+(function(){var show=true;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)show=false;else if(localStorage.getItem("mf_intro"))show=false;}catch(e){try{if(sessionStorage.getItem("mf_intro"))show=false;}catch(e2){}}if(show)document.documentElement.classList.add("intro-on");})();
