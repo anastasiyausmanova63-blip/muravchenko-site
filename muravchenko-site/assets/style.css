@@ -36,8 +36,13 @@ nav.menu.open ~ .burger .ic-prop{opacity:1; transform:none; animation:prop-spinu
 @keyframes prop-spinup{from{transform:rotate(0deg) scale(.3)} to{transform:rotate(540deg) scale(1)}}
 @keyframes prop-run{from{transform:rotate(0deg)} to{transform:rotate(360deg)}}
 .burger:active{transform:scale(.92)}
+@media (min-width:900px){
+  header.top nav.menu{left:auto; right:max(16px, calc((100vw - 1160px)/2 + 8px)); width:340px; border:1px solid rgba(201,162,75,.35); border-top:0; border-radius:0 0 18px 18px; box-shadow:0 24px 50px rgba(8,14,28,.35); clip-path:circle(0 at calc(100% - 30px) 0)}
+  header.top nav.menu.open{clip-path:circle(150% at calc(100% - 30px) 0)}
+  header.top nav.menu a{font-size:1rem; padding:12px 14px}
+}
 @media (prefers-reduced-motion:reduce){ nav.menu, nav.menu a, nav.menu.open, nav.menu.open a, .burger svg{transition:none!important} nav.menu.open ~ .burger .ic-prop{animation:none; transform:none} }
-@media (max-width:1520px){
+@media all{
   .brand{flex:1}
   .brand span{white-space:normal}
   nav.menu{display:flex; overflow:hidden; position:absolute; top:68px; left:0; right:0; flex-direction:column; margin-left:0; padding:14px 16px 20px; border-bottom:1px solid rgba(201,162,75,.35);
