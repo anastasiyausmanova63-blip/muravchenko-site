@@ -1,1 +1,1 @@
-(function(){var show=!/\/(biography|professional|awards|foundation|videos|contacts)(\.html)?\/?$/.test(location.pathname)&&(!location.hash||location.hash==="#home");if(show){try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)show=false;}catch(e){}}if(show)document.documentElement.classList.add("intro-on");})();
+(function(){var show=!/\/(biography|professional|awards|foundation|videos|contacts)(\.html)?\/?$/.test(location.pathname)&&(!location.hash||location.hash==="#home");if(show)document.documentElement.classList.add("intro-on");})();

@@ -41,7 +41,7 @@ nav.menu.open ~ .burger .ic-prop{opacity:1; transform:none; animation:prop-spinu
   header.top nav.menu.open{clip-path:circle(150% at calc(100% - 30px) 0)}
   header.top nav.menu a{font-size:1rem; padding:12px 14px}
 }
-@media (prefers-reduced-motion:reduce){ nav.menu, nav.menu a, nav.menu.open, nav.menu.open a, .burger svg{transition:none!important} nav.menu.open ~ .burger .ic-prop{animation:none; transform:none} }
+
 @media all{
   .brand{flex:1}
   .brand span{white-space:normal}

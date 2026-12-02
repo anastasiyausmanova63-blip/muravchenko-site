@@ -300,7 +300,7 @@ function openPreview(id,t,d,src){ const m=document.getElementById("vm"); if(!m) 
 function openVid(id,t,src){ const m=document.getElementById("vm"); if(!m) return; m.classList.remove("preview");
   m.querySelector(".vm-t").textContent=t; m.classList.add("open"); m.setAttribute("aria-hidden","false");
   m.querySelector(".vm-frame").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&fs=1&playsinline=1&modestbranding=1" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="video"></iframe>'; m.querySelector(".vm-yt").href="https://www.youtube.com/watch?v="+id; zoomIn(src); }
-let zoomSrc=null; const NOMO=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let zoomSrc=null; const NOMO=false;
 function zoomRects(src){ const m=document.getElementById("vm"), box=m.querySelector(".vm-box"), fr=m.querySelector(".vm-frame");
   const shot=(src&&src.querySelector(".shot"))||src; if(!shot) return null; const a=shot.getBoundingClientRect(), b=box.getBoundingClientRect(), f=fr.getBoundingClientRect();
   return `translate(${a.left-b.left}px,${a.top-b.top}px) scale(${a.width/f.width},${a.height/f.height})`; }
